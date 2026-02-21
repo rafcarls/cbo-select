@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Demo</title>
+</head>
+<body>
+    <h1>Demonstração da Biblioteca CBO Select</h1>
+
+    <section>
+        <h2>1. Criação dinâmica de um &lt;select&gt; dentro do container especificado</h2>
+        <div class="select-container"></div>
+    </section>
+
+    <section>
+        <h2>2. Carregamento de opções em um &lt;select&gt; existente</h2>
+        <select id="occupation-select"></select>
+    </section>
+
+    <section>
+        <h2>3. Criação dinâmica de um &lt;datalist&gt; e um &lt;input&gt; dentro do container especificado</h2>
+        <div id="datalist-container"></div>
+    </section>
+
+    <section>
+        <h2>4. Carregamento de opções em um &lt;datalist&gt; existente</h2>
+        <input type="text" id="occupation-input" list="occupation-datalist" />
+        <datalist id="occupation-datalist"></datalist>
+    </section>
+
+    <script src="../src/js/cbo-select.js"></script>
+    <script src="./demo.js"></script>
+</body>
+</html>
